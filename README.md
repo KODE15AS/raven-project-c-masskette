@@ -60,7 +60,7 @@ the overlap assert fails on api.zoo.dev — the audit verdict is the demo.
 cd ~/dev/raven-project-c-masskette
 
 # one-time: token (same variable as project A)
-cp .env.example .env   # then paste ZOO_API_TOKEN value
+# ZOO_API_TOKEN is delivered by Bitvordr (shared/zoo) to secrets/zoo/TOKEN-VALUE
 
 # run the stack-up audit (compiles KCL via Zoo API, exports STEP)
 docker compose run --rm verify
